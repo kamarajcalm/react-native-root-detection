@@ -1,0 +1,25 @@
+# Ignore Yarn internal files
+.yarn/*
+!.yarn/sdks
+
+# Ignore build and dependency folders
+node_modules/
+dist/
+build/
+
+# Ignore lockfiles and generated configs
+yarn.lock
+package-lock.json
+
+# Ignore compiled or generated JS
+*.cjs
+
+# Ignore configuration and metadata files
+babel.config.js
+metro.config.js
+eslint.config.mjs
+jest.config.js
+
+# Ignore example builds (optional)
+example/android/
+example/ios/

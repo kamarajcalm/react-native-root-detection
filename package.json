@@ -1,7 +1,7 @@
 {
   "name": "@kamarajcalm/react-native-root-detection",
-  "version": "0.1.0",
-  "description": "test",
+  "version": "0.1.2",
+  "description": "@kamarajcalm/react-native-root-detection is a React Native library to check whether a mobile device is rooted (Android) or jailbroken (iOS). Its purpose is to help apps verify that they are running in a secure / unmodified environment, so that sensitive operations can be protected.It supports usb debugging detection, emulator detection, and root hiding apps detection.",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
   "exports": {
@@ -47,14 +47,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kamarajcalm/kamarajcalm-react-native-root-detection.git"
+      "url": "git+https://github.com/kamarajcalm/react-native-root-detection.git"
   },
   "author": "Kamaraj <kamraj089@gmail.com> (https://github.com/kamarajcalm)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/kamarajcalm/kamarajcalm-react-native-root-detection/issues"
+      "url": "https://github.com/kamarajcalm/react-native-root-detection/issues"
   },
-  "homepage": "https://github.com/kamarajcalm/kamarajcalm-react-native-root-detection#readme",
+   "homepage": "https://github.com/kamarajcalm/react-native-root-detection#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
