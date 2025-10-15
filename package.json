@@ -1,6 +1,6 @@
 {
   "name": "@kamarajcalm/react-native-root-detection",
-  "version": "0.1.2",
+  "version": "0.1.1",
   "description": "@kamarajcalm/react-native-root-detection is a React Native library to check whether a mobile device is rooted (Android) or jailbroken (iOS). Its purpose is to help apps verify that they are running in a secure / unmodified environment, so that sensitive operations can be protected.It supports usb debugging detection, emulator detection, and root hiding apps detection.",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
